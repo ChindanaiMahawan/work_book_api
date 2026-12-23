@@ -1,0 +1,28 @@
+@baseUrl = http://localhost:3000
+
+### 
+GET {{baseUrl}}/v1/regions/ภาคใต้/restaurants?page=1&limit=20
+
+### 
+GET {{baseUrl}}/v1/provinces/summary
+
+###
+GET {{baseUrl}}/v1/restaurants/michelin
+
+### ร้านหนึ่งแห่ง
+GET {{baseUrl}}/v1/restaurants/1
+
+### รายการร้าน
+GET {{baseUrl}}/v1/restaurants?page=1&limit=20
+
+###
+GET {{baseUrl}}/v1/regions/:name/restaurants 
+
+###
+GET {{baseUrl}}/v1/provinces/summary 
+
+###
+GET {{baseUrl}}/v1/restaurants/michelin 
+
+###
+GET {{baseUrl}}/v1/restaurants/id=999999
